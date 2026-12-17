@@ -1,0 +1,106 @@
+practitioner_type,source,practice_size,score
+Acupuncturist,Conference,Multi-provider,2.4943935214025097
+Acupuncturist,Conference,Small group,2.2318257823075087
+Acupuncturist,Conference,Solo,2.240208438393007
+Acupuncturist,Inbound website,Multi-provider,2.6202344931921333
+Acupuncturist,Inbound website,Small group,2.0961875945537063
+Acupuncturist,Inbound website,Solo,1.3885417351838454
+Acupuncturist,Paid social,Multi-provider,2.448769082657131
+Acupuncturist,Paid social,Small group,1.804454887823092
+Acupuncturist,Paid social,Solo,1.5335070319941726
+Acupuncturist,Practitioner referral,Multi-provider,2.788511168461333
+Acupuncturist,Practitioner referral,Small group,2.3219430375583765
+Acupuncturist,Practitioner referral,Solo,1.7287389237086666
+Acupuncturist,Webinar,Multi-provider,2.2452344931921333
+Acupuncturist,Webinar,Small group,1.4324093504465376
+Acupuncturist,Webinar,Solo,1.5207838052013545
+Fertility clinic,Conference,Multi-provider,5.595234493192133
+Fertility clinic,Conference,Small group,3.737410849362438
+Fertility clinic,Conference,Solo,2.6067541847640427
+Fertility clinic,Inbound website,Multi-provider,10.681655180142322
+Fertility clinic,Inbound website,Small group,2.716497202969426
+Fertility clinic,Inbound website,Solo,3.942352098096982
+Fertility clinic,Paid social,Multi-provider,1.7567256462540288
+Fertility clinic,Paid social,Small group,1.9240328506591744
+Fertility clinic,Paid social,Solo,3.5565431164901664
+Fertility clinic,Practitioner referral,Multi-provider,4.095234493192133
+Fertility clinic,Practitioner referral,Small group,4.866907172504752
+Fertility clinic,Practitioner referral,Solo,2.448769082657131
+Fertility clinic,Webinar,Multi-provider,9.977103456301641
+Fertility clinic,Webinar,Small group,3.3444041797136124
+Fertility clinic,Webinar,Solo,2.6067541847640427
+Functional medicine,Conference,Multi-provider,3.866907172504752
+Functional medicine,Conference,Small group,2.9068751050596737
+Functional medicine,Conference,Solo,3.0317435039944796
+Functional medicine,Inbound website,Multi-provider,4.228738923708667
+Functional medicine,Inbound website,Small group,2.853437552529837
+Functional medicine,Inbound website,Solo,2.67253173715714
+Functional medicine,Paid social,Multi-provider,3.465497545462966
+Functional medicine,Paid social,Small group,2.5649916179416934
+Functional medicine,Paid social,Solo,2.2450492104234305
+Functional medicine,Practitioner referral,Multi-provider,4.116187594553707
+Functional medicine,Practitioner referral,Small group,3.9794720642704364
+Functional medicine,Practitioner referral,Solo,3.2966595370998313
+Functional medicine,Webinar,Multi-provider,4.098150606687455
+Functional medicine,Webinar,Small group,3.811092084919619
+Functional medicine,Webinar,Solo,2.4132960351668427
+Midwife,Conference,Multi-provider,3.053217050814274
+Midwife,Conference,Small group,2.3764138030401267
+Midwife,Conference,Solo,1.8853588838460245
+Midwife,Inbound website,Multi-provider,3.0430804697067932
+Midwife,Inbound website,Small group,2.0604663448838942
+Midwife,Inbound website,Solo,1.4297454287368558
+Midwife,Paid social,Multi-provider,2.9478423744686983
+Midwife,Paid social,Small group,1.689987341381333
+Midwife,Paid social,Solo,1.8617188409170256
+Midwife,Practitioner referral,Multi-provider,2.3370889402022454
+Midwife,Practitioner referral,Small group,3.0865768119928485
+Midwife,Practitioner referral,Solo,2.149311520808226
+Midwife,Webinar,Multi-provider,2.865421298427942
+Midwife,Webinar,Small group,2.6160219004394496
+Midwife,Webinar,Solo,1.9640881922571365
+Naturopath,Conference,Multi-provider,3.5699812038692524
+Naturopath,Conference,Small group,2.706875105059674
+Naturopath,Conference,Solo,2.610690872415532
+Naturopath,Inbound website,Multi-provider,4.650180379378564
+Naturopath,Inbound website,Small group,2.7334411462952337
+Naturopath,Inbound website,Solo,1.6848252519295366
+Naturopath,Paid social,Multi-provider,3.0354780338761826
+Naturopath,Paid social,Small group,2.1394532094229524
+Naturopath,Paid social,Solo,1.5925237940213333
+Naturopath,Practitioner referral,Multi-provider,2.942352098096982
+Naturopath,Practitioner referral,Small group,3.3492035240722613
+Naturopath,Practitioner referral,Solo,2.981396558245083
+Naturopath,Webinar,Multi-provider,4.055085877013438
+Naturopath,Webinar,Small group,2.784990601934626
+Naturopath,Webinar,Solo,1.9173491922722452
+Nutritionist,Conference,Multi-provider,2.733556660182984
+Nutritionist,Conference,Small group,2.321148365760124
+Nutritionist,Conference,Solo,1.9966557846962338
+Nutritionist,Inbound website,Multi-provider,2.903877402364543
+Nutritionist,Inbound website,Small group,1.4501116634248252
+Nutritionist,Inbound website,Solo,1.6911819775018349
+Nutritionist,Paid social,Multi-provider,2.4002233268496505
+Nutritionist,Paid social,Small group,1.4657715582450832
+Nutritionist,Paid social,Solo,1.4462740990728888
+Nutritionist,Practitioner referral,Multi-provider,2.8490092616508615
+Nutritionist,Practitioner referral,Small group,2.756725646254029
+Nutritionist,Practitioner referral,Solo,2.2001589784353444
+Nutritionist,Webinar,Multi-provider,1.9960287443267777
+Nutritionist,Webinar,Small group,1.698647458622169
+Nutritionist,Webinar,Solo,1.6529813761802912
+OB-GYN,Conference,Multi-provider,3.01839499381103
+OB-GYN,Conference,Small group,2.020234493192133
+OB-GYN,Conference,Solo,2.845234493192133
+OB-GYN,Inbound website,Multi-provider,4.341137372585005
+OB-GYN,Inbound website,Small group,2.4449161153385868
+OB-GYN,Inbound website,Solo,1.8961875945537066
+OB-GYN,Paid social,Multi-provider,2.5577178746618987
+OB-GYN,Paid social,Small group,2.420497961486192
+OB-GYN,Paid social,Solo,2.020234493192133
+OB-GYN,Practitioner referral,Multi-provider,3.109304084720121
+OB-GYN,Practitioner referral,Small group,2.5161875945537067
+OB-GYN,Practitioner referral,Solo,1.8365768119928483
+OB-GYN,Webinar,Multi-provider,2.0137183004692427
+OB-GYN,Webinar,Small group,2.7606497332590174
+OB-GYN,Webinar,Solo,2.0585287443267775
